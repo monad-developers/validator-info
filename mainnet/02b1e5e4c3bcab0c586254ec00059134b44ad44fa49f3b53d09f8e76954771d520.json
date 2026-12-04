@@ -1,0 +1,13 @@
+{
+  "id": 232,
+  "name": "Category Labs - 1",
+  "secp": "02b1e5e4c3bcab0c586254ec00059134b44ad44fa49f3b53d09f8e76954771d520",
+  "bls": "a2e1ac236008cf686452bbd79991df670846e42e63d102d94d7aea9b03b579772c9f5d98042574cd90078084817606ea",
+  "website": "https://www.category.xyz/",
+  "description": "We build high-performance decentralized systems",
+  "logo": "https://pbs.twimg.com/profile_images/1868681220516696065/LFhFcEhc_400x400.jpg",
+  "x": "https://x.com/category_xyz",
+  "registration_date": "2026-12-04",
+  "decommissioned": false,
+  "vdp": false
+}
