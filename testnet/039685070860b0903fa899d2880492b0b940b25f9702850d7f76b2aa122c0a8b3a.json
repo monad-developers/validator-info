@@ -8,6 +8,6 @@
   "logo": "https://raw.githubusercontent.com/endorphinestake/resources/main/media-kit/logo-endorphine.png",
   "x": "https://x.com/endorphinestake",
   "registration_date": "2025-11-26",
-  "decommissioned": false,
+  "decommissioned": true,
   "vdp": true
 }
