@@ -8,6 +8,6 @@
   "logo": "https://cdn.prod.website-files.com/5f699e8d6a7c1154451f214a/6840576566a3373a84dbfec2_Icon_White.png",
   "x": "https://x.com/StakingFac",
   "registration_date": "2025-11-21",
-  "decommissioned": false,
+  "decommissioned": true,
   "vdp": true
 }
