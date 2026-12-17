@@ -1,0 +1,13 @@
+{
+  "id": 233,
+  "name": "FastX",
+  "secp": "028d3a40f7990634b9505336426738aaf7598f10a4ec636ecbe69b16ab3ebfd392",
+  "bls": "847496c16aeb2b948c3743b41c0303146155fab073d393336a6d013950fb73c500c5fb4a19c383c072f9e7ec87010caf",
+  "website": "",
+  "description": "FastX validator on Monad mainnet.",
+  "logo": "https://raw.githubusercontent.com/MacroHarry/validator-info/fastx-mainnet-233/assets/fastx-logo.jpg",
+  "x": "",
+  "registration_date": "2026-12-15",
+  "decommissioned": false,
+  "vdp": false
+}
