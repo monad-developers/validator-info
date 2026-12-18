@@ -8,6 +8,6 @@
   "logo": "https://storage.googleapis.com/redundex.com/logo/compact-logo.png",
   "x": "https://x.com/RedundexHQ",
   "registration_date": "2025-11-12",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }
