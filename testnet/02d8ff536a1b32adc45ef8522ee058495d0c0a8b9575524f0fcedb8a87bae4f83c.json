@@ -1,0 +1,13 @@
+{
+  "id": 288,
+  "name": "cerium",
+  "secp": "02d8ff536a1b32adc45ef8522ee058495d0c0a8b9575524f0fcedb8a87bae4f83c",
+  "bls": "904ffe66ccfa673a5e901ba7e6b34d69ec4bc63d84c025ac8bdc709b78bd86a6ef2ba4201c2f90359de440da794c1a98",
+  "website": "https://ceriumxyz.com",
+  "description": "CeriumXYZ",
+  "logo": "https://avatars.githubusercontent.com/u/219765384?s=200&v=4",
+  "x": "https://x.com/roborunxyz",
+  "registration_date": "2026-12-11",
+  "decommissioned": false,
+  "vdp": false
+}
