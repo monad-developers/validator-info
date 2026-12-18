@@ -8,6 +8,6 @@
   "logo": "https://wcs-logos.s3.us-east-1.amazonaws.com/wcs-logo-dark-bg.png",
   "x": "https://x.com/0xwatercooler",
   "registration_date": "2025-12-18",
-  "decommissioned": true,
+  "decommissioned": false,
   "vdp": false
 }

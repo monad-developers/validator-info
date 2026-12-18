@@ -8,6 +8,6 @@
   "logo": "https://raw.githubusercontent.com/DeSpread/despread-assets/main/logo.png",
   "x": "https://x.com/despreadlabs",
   "registration_date": "2025-11-06",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }
