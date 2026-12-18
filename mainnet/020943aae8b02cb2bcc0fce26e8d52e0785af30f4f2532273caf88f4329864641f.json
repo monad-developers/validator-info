@@ -8,6 +8,6 @@
   "logo": "https://pbs.twimg.com/profile_images/1932719728662831104/Rmp-zeGO_400x400.jpg",
   "x": "https://x.com/validaoxyz",
   "registration_date": "2025-11-08",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }
