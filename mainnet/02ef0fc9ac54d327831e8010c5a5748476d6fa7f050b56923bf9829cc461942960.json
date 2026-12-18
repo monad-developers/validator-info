@@ -8,6 +8,6 @@
   "logo": "https://www.kamunagi.xyz/logo/kamunagi.png",
   "x": "https://x.com/kamunagi_xyz",
   "registration_date": "2026-01-19",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }

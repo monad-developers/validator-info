@@ -8,6 +8,6 @@
   "logo": "https://files.altlayer.io/AltLayer-brand-kit/Token%20Icon/PNG/Token%20Icon_Purple_02.png",
   "x": "https://x.com/alt_layer",
   "registration_date": "2025-11-20",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }

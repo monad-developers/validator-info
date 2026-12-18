@@ -8,6 +8,6 @@
   "logo": "https://pub-storage.justnod.es/assets/justnodes_black.jpg",
   "x": "https://x.com/god_of_insights",
   "registration_date": "2025-12-02",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }

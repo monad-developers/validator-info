@@ -8,6 +8,6 @@
   "logo": "https://prod-validators.nyc3.digitaloceanspaces.com/wmbunykyzah9rvnwdrup7drqs3dv",
   "x": "https://x.com/DeadKingSociety",
   "registration_date": "2025-11-13",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }

@@ -8,6 +8,6 @@
   "logo": "https://s3.amazonaws.com/keybase_processed_uploads/cd5ed2719db24ffa391fc092e3a1e105_360_360.jpg",
   "x": "https://x.com/twinstake_io",
   "registration_date": "2025-11-08",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }

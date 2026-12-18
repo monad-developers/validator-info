@@ -9,5 +9,5 @@
   "x": "https://x.com/inactive",
   "registration_date": "2025-11-24",
   "decommissioned": true,
-  "vdp": true
+  "vdp": false
 }

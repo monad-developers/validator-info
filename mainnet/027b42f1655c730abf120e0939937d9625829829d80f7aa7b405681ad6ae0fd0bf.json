@@ -8,6 +8,6 @@
   "logo": "https://ledgerwise.io/img/icon1024.png",
   "x": "https://x.com/ledgerwiseio",
   "registration_date": "2025-12-02",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }

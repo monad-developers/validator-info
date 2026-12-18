@@ -8,6 +8,6 @@
   "logo": "https://qluoylkpykklajrjkfdh.supabase.co/storage/v1/object/public/operator-logos/DIN_Logo-Circ_Orange.png",
   "x": "https://x.com/DINBuild",
   "registration_date": "2025-12-01",
-  "decommissioned": false,
-  "vdp": true
+  "decommissioned": true,
+  "vdp": false
 }
