@@ -1,0 +1,14 @@
+{
+  "id": 234,
+  "name": "openbitlab",
+  "secp": "03bbf29c3977dd8bc4bc1fc7e43195943b3a8a6f14f98d792caf687d6264d04e28",
+  "bls": "a7db9b1fc4c394f43c354cc4dd5a7fb8a10ac8a3cdf0960800429b4ed2939c645d1f5e2f6d2967532c2c7b3c14ece96a",
+  "website": "https://openbitlab.com",
+  "description": "Proudly staking your assets since 2016",
+  "x": "https://x.com/openbitlab_node/",
+  "registration_date": "2026-12-21",
+  "decommissioned": false,
+  "metrics_address": "178.63.116.122",
+  "metrics_port": 9143,
+  "vdp": false
+}
