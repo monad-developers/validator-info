@@ -1,0 +1,13 @@
+{
+  "id": 223,
+  "name": "Jichu",
+  "secp": "0397fb923c26f920a136327c501eb3b0441776b98b15b56fe9555174c023150f70",
+  "bls": "af73f1bf90a632162fe837cd51877900ec602283b2bb6a504d04566d7f95be686f0bae3148fd379913f34d71347fa427",
+  "website": "https://jichu.xyz/",
+  "description": "Berzan's mini computer securing Monad from home.",
+  "logo": "https://jichu.xyz/favicon.png",
+  "x": "https://x.com/jichu_xyz",
+  "registration_date": "2026-10-04",
+  "decommissioned": false,
+  "vdp": false
+}
