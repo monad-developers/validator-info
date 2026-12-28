@@ -10,5 +10,5 @@
   "decommissioned": false,
   "metrics_address": "178.63.116.122",
   "metrics_port": 9143,
-  "vdp": false
+  "vdp": true
 }
