@@ -8,6 +8,6 @@
   "logo": "https://raw.githubusercontent.com/jichu-labs/brand/refs/heads/main/Avatars/Avatar%201024x1024.png",
   "x": "https://x.com/jichu_xyz",
   "registration_date": "2026-07-28",
-  "decommissioned": false,
+  "decommissioned": true,
   "vdp": false
 }
